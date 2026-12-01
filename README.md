@@ -46,8 +46,8 @@ Encyclopedia-style tools for settings, histories, religions, factions, and publi
 
 Keeping kingdoms, bloodlines, magic rules, and cast arcs straight across multiple books.
 
-- ⭐ [ImagineYourBook](https://www.imagineyourbook.com/) - Series story bible that carries characters, arcs, open threads, and invented terms into the next volume.
-- [NovelCrafter](https://www.novelcrafter.com/) - Series Codex shared across books so lore and character progressions stay in sync.
+- ⭐ [ImagineYourBook](https://www.imagineyourbook.com/#landingSeriesTitle) - Series story bible that carries characters, arcs, open threads, and invented terms into the next volume.
+- [NovelCrafter](https://www.novelcrafter.com/features#feature-series) - Series Codex shared across books so lore and character progressions stay in sync.
 - [Plottr](https://plottr.com/) - Visual timeline and template-based plotter for series arcs and multi-POV outlines.
 - [Dabble](https://www.dabblewriter.com/) - Cloud novel writing app with plot grids, story notes, and goals.
 - [RelationCanvas](https://relationcanvas.com/) - Free browser tool for character relationship charts with a separate label for each direction; PNG export.
@@ -83,13 +83,13 @@ Structure and chronology for histories, wars, dynasties, and multi-POV epics.
 
 - [Aeon Timeline](https://www.aeontimeline.com/) - Timeline software for tracking events, ages, and chronology across a world's history.
 - [Timeline JS](https://timeline.knightlab.com/) - Open-source tool for publishing interactive historical timelines.
-- [Plottr](https://plottr.com/) - Series timelines and beat templates for multi-book chronology.
+- [Plottr](https://plottr.com/features/) - Series timelines and beat templates for multi-book chronology.
 
 ## Editing and Manuscript Rewrite
 
 Revision and critique once the world and draft exist on the page.
 
-- ⭐ [ImagineYourBook](https://www.imagineyourbook.com/) - Manuscript Rewrite for polishing or restructuring a full draft while keeping the author's voice and world terms.
+- ⭐ [ImagineYourBook](https://www.imagineyourbook.com/#manuscript-rewrite) - Manuscript Rewrite for polishing or restructuring a full draft while keeping the author's voice and world terms.
 - [ProWritingAid](https://prowritingaid.com/) - Style and manuscript reports for catching repetition, pacing, and consistency issues.
 - [AutoCrit](https://www.autocrit.com/) - Fiction-focused manuscript critique with genre-aware analysis.
 - [Marlowe (Authors.ai)](https://authors.ai/marlowe/) - Analytical AI manuscript feedback on plot, pacing, and character.
@@ -98,7 +98,7 @@ Revision and critique once the world and draft exist on the page.
 
 Getting the finished book into ebook and print shape.
 
-- ⭐ [ImagineYourBook](https://www.imagineyourbook.com/) - Reader and editor screen for formatting and line edits, with export to EPUB, Word, and Markdown.
+- ⭐ [ImagineYourBook](https://www.imagineyourbook.com/#your-author-workspace) - Reader and editor screen for formatting and line edits, with export to EPUB, Word, and Markdown.
 - [Atticus](https://www.atticus.io/) - Cross-platform book formatter for ebook and print interiors.
 - [Vellum](https://vellum.pub/) - Mac book formatting software with polished genre styles.
 - [Reedsy Studio](https://reedsy.com/studio) - Free writing and formatting studio.
@@ -107,7 +107,7 @@ Getting the finished book into ebook and print shape.
 
 Covers and titles that signal the setting and subgenre at a glance.
 
-- ⭐ [ImagineYourBook](https://www.imagineyourbook.com/) - Cover and title engine for unique covers and title ideas matched to the manuscript.
+- ⭐ [ImagineYourBook](https://www.imagineyourbook.com/#author-pack) - Cover and title engine for unique covers and title ideas matched to the manuscript.
 - [BookBrush](https://bookbrush.com/) - Author graphics studio for 3D covers, mockups, and promo images.
 - [Canva](https://www.canva.com/) - Design tool with AI helpers for promo graphics and social assets.
 - [Midjourney](https://www.midjourney.com/) - Image generation often used for concept art and cover mood boards.
