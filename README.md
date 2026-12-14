@@ -30,6 +30,7 @@ Long-form platforms that can draft manuscripts while holding world rules, cast, 
 - [Squibler](https://www.squibler.io/) - Book writing platform with AI drafting, outlines, and manuscript organization.
 - [NovelAI](https://novelai.net/) - Storytelling-focused AI with lorebooks for prose generation and fiction experimentation.
 - [LivingWriter](https://livingwriter.com/) - Novel writing app with outlines, boards, and story elements for long projects.
+- [Seal & Quill](https://sealquill.com/) - Tabletop RPG campaign tool that turns a game master's session notes into in-world town newspapers, NPC letters and secrets, with each issue remembering what earlier ones reported.
 
 ## Worldbuilding Wikis and Encyclopedias
 
