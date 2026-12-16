@@ -63,7 +63,7 @@ Map makers for endpapers, reader reference, GM navigation, and your own explorat
 - [Azgaar's Fantasy Map Generator](https://azgaar.github.io/Fantasy-Map-Generator/) - Free open source generator for procedural worlds with states, cultures, and rivers.
 - [Dungeon Scrawl](https://dungeonscrawl.com/) - Free tool for quick floor plans of castles, dungeons, and buildings.
 - [Dungeon Fog](https://www.dungeonfog.com/) - Map creator for battle maps, regions, and world overviews.
-- [Ink & Torch](https://maps.rowhousesoftware.com/) - Free dungeon, cave, town and forest maps from a seed word, so the same word always gives the same map.
+- [Ink & Torch](https://inkandtorch.com/) - Free dungeon, cave, town and forest maps from a seed word, so the same word always gives the same map.
 - [FantasyGen](https://fantasygen.net/) - AI map generator that turns a text prompt or sketch into world, regional, city, dungeon and battle maps.
 
 ## Names, Languages and Generators
@@ -71,6 +71,7 @@ Map makers for endpapers, reader reference, GM navigation, and your own explorat
 Help with names, words, and constructed languages that make a world feel lived-in.
 
 - [Fantasy Name Generators](https://www.fantasynamegenerators.com/) - Huge free collection of name generators for races, places, and objects.
+- [Kelyx AI Character Name Generator](https://kelyxai.com/tools/character-name-generator) - Free names for fantasy, sci-fi, anime, isekai and dark settings, six at a time, each with a note on its sound and the character it suits, and many with what their parts mean; runs in the browser, no AI.
 - [Lemula](https://lemula.app) - Evolve a world's languages from a proto-language through later stages and publish them as browsable dictionaries.
 - [Mingzi](https://mingzi.io/chinese-name-generator) - Authentic Chinese character name generator and surname directory with meanings, tones, and five-element balance for character naming.
 - [Name Awesome](https://nameawesome.com/) - Real U.S. first names by year and decade since 1880, with meanings and origins, for era-appropriate character names.
