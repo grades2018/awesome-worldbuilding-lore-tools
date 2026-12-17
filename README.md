@@ -65,6 +65,7 @@ Map makers for endpapers, reader reference, GM navigation, and your own explorat
 - [Dungeon Fog](https://www.dungeonfog.com/) - Map creator for battle maps, regions, and world overviews.
 - [Ink & Torch](https://inkandtorch.com/) - Free dungeon, cave, town and forest maps from a seed word, so the same word always gives the same map.
 - [FantasyGen](https://fantasygen.net/) - AI map generator that turns a text prompt or sketch into world, regional, city, dungeon and battle maps.
+- [Civika](https://civika.io/) - Browser-based fantasy map generator with editable terrain, custom place names, and layered SVG export.
 
 ## Names, Languages and Generators
 
