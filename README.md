@@ -75,6 +75,7 @@ Help with names, words, and constructed languages that make a world feel lived-i
 - [Lemula](https://lemula.app) - Evolve a world's languages from a proto-language through later stages and publish them as browsable dictionaries.
 - [Mingzi](https://mingzi.io/chinese-name-generator) - Authentic Chinese character name generator and surname directory with meanings, tones, and five-element balance for character naming.
 - [Name Awesome](https://nameawesome.com/) - Real U.S. first names by year and decade since 1880, with meanings and origins, for era-appropriate character names.
+- [NameForge](https://names.aicrawl.de) - Free full-name generator from real SSA 1880–2025 and Census 2020 data, by era, style, meaning and letter.
 - [OC Name Generator](https://botchelor.com/tools/oc-name-generator) - Free character names in five styles (fantasy, modern, sci-fi, gothic, cozy), feminine, masculine or neutral, twelve at a time, built from hand-picked lists and syllables rather than AI.
 - [Place Name Generator](https://botchelor.com/tools/place-name-generator) - Free names for towns, wilds, realms, and inns or cafés in five styles (fantasy, modern, sci-fi, gothic, cozy), twelve at a time, each labelled with what it is, built from hand-picked lists and syllables rather than AI.
 - [RandomGeneratr](https://randomgeneratr.com/tavern-profile) - Free fantasy tavern profiles with a name, atmosphere, house specialty, and mascot for campaign settings and fiction.
