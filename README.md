@@ -53,6 +53,7 @@ Keeping kingdoms, bloodlines, magic rules, and cast arcs straight across multipl
 - [Manyagi](https://manyagi.com/) - Private workspace for capturing and saving fictional worlds, with the option to attach an existing manuscript.
 - [RelationCanvas](https://relationcanvas.com/) - Free browser tool for character relationship charts with a separate label for each direction; PNG export.
 - [Castlori continuity worksheet](https://guide.castlori.com/continuity-worksheet/) - Free serial fiction worksheet for tracking established events, character beliefs, and what changes between chapters.
+- [Seed to Sequel](https://seedtosequel.com/) - Writing app for series authors that reads each chapter and keeps a story bible of characters, places, and facts, each linked to the line it came from.
 
 ## Maps and Cartography
 
