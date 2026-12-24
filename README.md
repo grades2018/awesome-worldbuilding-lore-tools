@@ -52,6 +52,7 @@ Keeping kingdoms, bloodlines, magic rules, and cast arcs straight across multipl
 - [Dabble](https://www.dabblewriter.com/) - Cloud novel writing app with plot grids, story notes, and goals.
 - [Manyagi](https://manyagi.com/) - Private workspace for capturing and saving fictional worlds, with the option to attach an existing manuscript.
 - [RelationCanvas](https://relationcanvas.com/) - Free browser tool for character relationship charts with a separate label for each direction; PNG export.
+- [RelationMap](https://relationmap.io/) - Relationship maps for the cast of a series or campaign, with labeled one-way or mutual lines and a share link.
 - [Castlori continuity worksheet](https://guide.castlori.com/continuity-worksheet/) - Free serial fiction worksheet for tracking established events, character beliefs, and what changes between chapters.
 
 ## Maps and Cartography
