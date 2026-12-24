@@ -53,6 +53,7 @@ Keeping kingdoms, bloodlines, magic rules, and cast arcs straight across multipl
 - [Manyagi](https://manyagi.com/) - Private workspace for capturing and saving fictional worlds, with the option to attach an existing manuscript.
 - [RelationCanvas](https://relationcanvas.com/) - Free browser tool for character relationship charts with a separate label for each direction; PNG export.
 - [Castlori continuity worksheet](https://guide.castlori.com/continuity-worksheet/) - Free serial fiction worksheet for tracking established events, character beliefs, and what changes between chapters.
+- [Story Ledger](https://github.com/lucha0404/story-ledger) - Python library that rebuilds character, object and plot state from chapter updates after a revision.
 
 ## Maps and Cartography
 
