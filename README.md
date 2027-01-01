@@ -27,6 +27,7 @@ Long-form platforms that can draft manuscripts while holding world rules, cast, 
 - ⭐ [Sudowrite](https://www.sudowrite.com/) - AI fiction suite with Story Bible, brainstorming, and prose drafting for genre novelists.
 - ⭐ [NovelCrafter](https://www.novelcrafter.com/) - Novel planning and prose workspace with a Codex for characters, places, factions, and lore.
 - [Campfire](https://www.campfirewriting.com/) - Modular writing suite with modules for magic systems, species, cultures, and manuscripts.
+- [Quarry](https://thestoryshack.com/writer/) - Story bible with linked character profiles, locations and interactive maps.
 - [Squibler](https://www.squibler.io/) - Book writing platform with AI drafting, outlines, and manuscript organization.
 - [NovelAI](https://novelai.net/) - Storytelling-focused AI with lorebooks for prose generation and fiction experimentation.
 - [LivingWriter](https://livingwriter.com/) - Novel writing app with outlines, boards, and story elements for long projects.
