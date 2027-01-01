@@ -57,6 +57,7 @@ Keeping kingdoms, bloodlines, magic rules, and cast arcs straight across multipl
 - [Castlori continuity worksheet](https://guide.castlori.com/continuity-worksheet/) - Free serial fiction worksheet for tracking established events, character beliefs, and what changes between chapters.
 - [Seal & Quill](https://sealquill.com/) - Campaign continuity for tabletop game masters that carries NPCs, places, and open threads from each session into the next, written up as an AI-drafted in-world town newspaper.
 - [Seed to Sequel](https://seedtosequel.com/) - Writing app for series authors that reads each chapter and keeps a story bible of characters, places, and facts, each linked to the line it came from.
+- [Story Ledger](https://github.com/lucha0404/story-ledger) - Python library that rebuilds character, object and plot state from chapter updates after a revision.
 
 ## Maps and Cartography
 
