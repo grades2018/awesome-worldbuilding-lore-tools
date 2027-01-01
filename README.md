@@ -56,6 +56,7 @@ Keeping kingdoms, bloodlines, magic rules, and cast arcs straight across multipl
 - [RelationMap](https://relationmap.io/) - Relationship maps for the cast of a series or campaign, with labeled one-way or mutual lines and a share link.
 - [Castlori continuity worksheet](https://guide.castlori.com/continuity-worksheet/) - Free serial fiction worksheet for tracking established events, character beliefs, and what changes between chapters.
 - [Seal & Quill](https://sealquill.com/) - Campaign continuity for tabletop game masters that carries NPCs, places, and open threads from each session into the next, written up as an AI-drafted in-world town newspaper.
+- [Seed to Sequel](https://seedtosequel.com/) - Writing app for series authors that reads each chapter and keeps a story bible of characters, places, and facts, each linked to the line it came from.
 
 ## Maps and Cartography
 
