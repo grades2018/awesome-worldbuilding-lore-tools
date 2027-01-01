@@ -82,6 +82,7 @@ Help with names, words, and constructed languages that make a world feel lived-i
 - [NameForge](https://names.aicrawl.de) - Free full-name generator from real SSA 1880–2025 and Census 2020 data, by era, style, meaning and letter.
 - [OC Name Generator](https://botchelor.com/tools/oc-name-generator) - Free character names in five styles (fantasy, modern, sci-fi, gothic, cozy), feminine, masculine or neutral, twelve at a time, built from hand-picked lists and syllables rather than AI.
 - [Place Name Generator](https://botchelor.com/tools/place-name-generator) - Free names for towns, wilds, realms, and inns or cafés in five styles (fantasy, modern, sci-fi, gothic, cozy), twelve at a time, each labelled with what it is, built from hand-picked lists and syllables rather than AI.
+- [LittleTool](https://littletool.com/) - Free browser tools for fiction and web-serial authors, including RPG skill, fantasy class and cultivation realm name generators, run locally with no sign-up.
 - [RandomGeneratr](https://randomgeneratr.com/tavern-profile) - Free fantasy tavern profiles with a name, atmosphere, house specialty, and mascot for campaign settings and fiction.
 - [Vulgarlang](https://www.vulgarlang.com/) - Conlang generator for consistent fictional languages, words, and grammar.
 - [Donjon](https://donjon.bin.sh/) - Classic generators for names, calendars, weather, and dungeon content.
