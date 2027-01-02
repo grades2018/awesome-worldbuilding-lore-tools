@@ -42,6 +42,7 @@ Encyclopedia-style tools for settings, histories, religions, factions, and publi
 - [Obsidian](https://obsidian.md/) - Linked-note vault popular for lore wikis, character sheets, and continuity graphs.
 - [Notion](https://www.notion.so/) - Flexible workspace often used as a custom world wiki and series bible.
 - [Scrivener](https://www.literatureandlatte.com/scrivener/) - Long-form writing app with corkboard, research folders, and binder for lore notes.
+- [SAGALITH](https://www.sagalith.com/) - Private, ad-free worldbuilding and novel writing workspace linking story bible entries, interactive Atlas maps, timelines, and family trees directly into chapters.
 
 ## Series Bibles and Lore Continuity
 
