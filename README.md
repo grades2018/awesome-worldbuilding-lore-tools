@@ -77,6 +77,7 @@ Map makers for endpapers, reader reference, GM navigation, and your own explorat
 
 Help with names, words, and constructed languages that make a world feel lived-in.
 
+- [DND Name Generator](https://dndnamesgen.com/) - Generate fantasy character names and keep a cast list in your browser between writing sessions.
 - [Fantasy Name Generators](https://www.fantasynamegenerators.com/) - Huge free collection of name generators for races, places, and objects.
 - [Kelyx AI Character Name Generator](https://kelyxai.com/tools/character-name-generator) - Free names for fantasy, sci-fi, anime, isekai and dark settings, six at a time, each with a note on its sound and the character it suits, and many with what their parts mean; runs in the browser, no AI.
 - [Lemula](https://lemula.app) - Evolve a world's languages from a proto-language through later stages and publish them as browsable dictionaries.
